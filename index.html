@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Creative Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+   <link rel="stylesheet" href="./style.css">
+  </head>
+
+  <body>
+    <!-- NAV -->
+    <nav>
+      <h2>CreativePro</h2>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Projects</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <h1>TREDPRICELESS NEWS</h1>
+      <p>This is where you get the premium news on anything at all</p>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services">
+      <h2>Search Trends</h2>
+
+      <!-- Search Bar -->
+      <div style="margin-bottom: 20px">
+        <input
+          id="search"
+          placeholder="Enter a topic (e.g. AI, Football)"
+          style="padding: 10px; width: 60%; border: none; border-radius: 5px"
+        />
+        <button
+          onclick="getNews()"
+          style="
+            padding: 10px 20px;
+            background: orange;
+            border: none;
+            cursor: pointer;
+          "
+        >
+          Search
+        </button>
+      </div>
+
+      <!-- Results Grid -->
+      <div class="grid" id="news-container">
+        <!-- News will appear here -->
+      </div>
+    </section>
+
+    
+    <!-- CONTACT -->
+    <section class="contact">
+      <h2>Let's Work Together</h2>
+      <p>Contact me to build something amazing.</p>
+    </section>
+    <script src="./script.js"></script>
+  </body>
+</html>
